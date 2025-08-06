@@ -50,7 +50,7 @@ export function LoginForm() {
   return (
     <Card className="w-full max-w-md shadow-2xl">
       <CardHeader>
-        <CardTitle className="text-3xl font-bold text-center">Crystal Land Academy</CardTitle>
+        <CardTitle className="text-3xl font-bold text-center">PixelForge Nexus</CardTitle>
         <CardDescription className="text-center">
           Enter your email to receive a PIN
         </CardDescription>
